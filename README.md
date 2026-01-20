@@ -1,2 +1,13 @@
-# California_House_Price_Prediction
-California House Price Prediction is a machine learning project that predicts housing prices using California census data. It includes data preprocessing, EDA, feature scaling, regression modeling, and evaluation using R², MAE, and MSE.
+### California House Price Prediction
+
+### Softwares and Tools Requirements
+
+1. [GitHub Account](https://github.com)
+2. [VS Code IDE](https://code.visualstudio.com/download)
+3. [Streamlit Account](https://streamlit.io/cloud)
+4. [Git CLI](https://git-scm.com/install/windows)
+
+Create a new environment
+```
+python -m venv myenv
+```
