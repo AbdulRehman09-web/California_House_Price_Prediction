@@ -1,0 +1,25 @@
+# Your workflow name
+name: Deploy to Render
+
+# Run workflow on every push to main branch
+on:
+  push:
+    branches: [main]
+
+# Your workflow jobs
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Check-out your repository
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      ### ⬇ IMPORTANT PART ⬇ ###
+
+      - name: Trigger Render Deployment
+        run: |
+          curl -X POST ${{ secrets.RENDER_DEPLOY_HOOK }}
+
+      ### ⬆ IMPORTANT PART ⬆ ###
